@@ -5,7 +5,7 @@
 🤖 Interested in AI & Machine Learning
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/yehuda-haviv-819047440/">
+  <a href="https://www.linkedin.com/in/yehuda-haviv">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
@@ -51,10 +51,10 @@
 ## 📌 Selected Projects  
 
 ### [FastShield](https://github.com/y-haviv/fast-shield)  
-High-throughput multithreaded file encryption tool in C++ for Windows.
+High-throughput multithreaded file encryption engine in C++ (Windows & Linux).
 
 ### [Android Subtitle Overlay](https://github.com/y-haviv/android-subtitle-overlay)  
-Android application for real-time subtitle overlay on video playback.
+Android app for real-time on-device subtitles over any audio playing on the device.
 
 
 ---
