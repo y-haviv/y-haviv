@@ -50,6 +50,9 @@
 
 ## 📌 Selected Projects  
 
+### [Drone360](https://github.com/y-haviv/drone360-gaussian-splatting)  
+360° drone video to a walkable 3D Gaussian Splatting model, with route planning and depth-based autonomous flight.
+
 ### [FastShield](https://github.com/y-haviv/fast-shield)  
 High-throughput multithreaded file encryption engine in C++ (Windows & Linux).
 
